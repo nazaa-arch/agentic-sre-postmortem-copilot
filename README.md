@@ -1,5 +1,7 @@
 # Agentic SRE Alert Triage & Postmortem Copilot
 
+[![CI](https://github.com/nazaa-arch/agentic-sre-postmortem-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/agentic-sre-postmortem-copilot/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Python MCP Server + Next.js/TypeScript copilot untuk melakukan triase log/metrik insiden produksi secara otomatis dan menyusun draf *blameless postmortem* dengan gerbang persetujuan manusia (*Human-in-the-Loop*).
 
 ## Tujuan
