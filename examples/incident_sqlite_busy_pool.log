@@ -1,0 +1,7 @@
+{"timestamp":"2026-12-24T11:10:00Z","service":"billing-api","level":"ERROR","message":"sqlite3.OperationalError: database is locked (SQLITE_BUSY) on table invoices for order 9012"}
+{"timestamp":"2026-12-24T11:10:02Z","service":"billing-api","level":"ERROR","message":"sqlite3.OperationalError: database is locked (SQLITE_BUSY) on table invoices for order 9013"}
+{"timestamp":"2026-12-24T11:10:04Z","service":"billing-api","level":"ERROR","message":"sqlite3.OperationalError: database is locked (SQLITE_BUSY) on table invoices for order 9014"}
+redis-1 | 1:M 24 Dec 2026 11:10:06.100 # max number of clients reached
+billing-api-1 | 2026-12-24T11:10:07Z ERROR TimeoutError: QueuePool limit of size 10 overflow 20 reached, connection timed out
+nginx-proxy-1 | 10.0.0.22 - - [24/Dec/2026:11:10:12 +0000] "POST /api/v1/invoices HTTP/1.1" 504 167 "-" "python-httpx/0.27"
+billing-api-1 | 2026-12-24T11:12:00Z INFO Service recovered after WAL pragma and pool recycle

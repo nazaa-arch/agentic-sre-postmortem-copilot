@@ -5,7 +5,6 @@ from sre_copilot.mcp_server import handle_rpc_request
 from sre_copilot.postmortem import PostmortemStatus, approve_postmortem, draft_postmortem, reject_postmortem
 from sre_copilot.triage import triage_incident
 
-
 SAMPLE_LOGS = [
     {"timestamp": "2026-12-02T10:00:01Z", "service": "checkout-api", "level": "ERROR", "message": "DB connection timeout for order 88123"},
     {"timestamp": "2026-12-02T10:00:05Z", "service": "checkout-api", "level": "ERROR", "message": "DB connection timeout for order 88129"},

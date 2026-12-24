@@ -1,0 +1,11 @@
+2026-12-24T10:00:00Z vps-prod-01 kernel: [84210.112] Out of memory: Killed process 4812 (uvicorn) total-vm:2098120kB, anon-rss:1048576kB
+fastapi-worker-1 | 2026-12-24T10:00:01Z CRITICAL Worker process killed by SIGKILL (exit code 137)
+fastapi-worker-1 exited with code 137
+Container fastapi-worker-1 Restarting
+nginx-proxy-1 | 2026/12/24 10:00:04 [error] 29#29: *412 connect() failed (111: Connection refused) while connecting to upstream, client: 10.0.0.15, server: _, request: "POST /api/v1/orders HTTP/1.1", upstream: "http://172.18.0.4:8000/api/v1/orders"
+nginx-proxy-1 | 10.0.0.15 - - [24/Dec/2026:10:00:05 +0000] "POST /api/v1/orders HTTP/1.1" 502 157 "-" "curl/8.4.0"
+nginx-proxy-1 | 10.0.0.16 - - [24/Dec/2026:10:00:07 +0000] "POST /api/v1/orders HTTP/1.1" 502 157 "-" "curl/8.4.0"
+nginx-proxy-1 | 2026/12/24 10:00:10 [error] 29#29: *415 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 10.0.0.18, server: _, request: "GET /api/v1/catalog HTTP/1.1", upstream: "http://172.18.0.4:8000/api/v1/catalog"
+nginx-proxy-1 | 10.0.0.18 - - [24/Dec/2026:10:00:10 +0000] "GET /api/v1/catalog HTTP/1.1" 504 167 "-" "curl/8.4.0"
+fastapi-worker-1 | 2026-12-24T10:02:15Z INFO Application startup complete. Health check passed.
+nginx-proxy-1 | 10.0.0.15 - - [24/Dec/2026:10:02:20 +0000] "GET /health HTTP/1.1" 200 24 "-" "curl/8.4.0"

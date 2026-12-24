@@ -1,0 +1,5 @@
+Dec 24 12:00:01 vps-edge-02 dockerd[912]: write /var/lib/docker/containers/abc12345def/abc12345def-json.log: no space left on device (ENOSPC)
+{"ts":1798113605,"logger":"caddy","level":"error","request":{"method":"GET","uri":"/api/v1/health"},"status":502,"err":"tls: x509: certificate has expired or is not yet valid"}
+nginx-edge-1 | 2026/12/24 12:00:08 [crit] 14#14: *99 SSL_do_handshake() failed (SSL_ERROR_EXPIRED_CERT_ALERT) while SSL handshaking
+Dec 24 12:00:12 vps-edge-02 systemd[1]: api-gateway.service: Main process exited, code=exited, status=1/FAILURE
+Dec 24 12:00:15 vps-edge-02 systemd[1]: api-gateway.service: Scheduled restart job, restart counter is at 4.

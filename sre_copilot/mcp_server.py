@@ -65,7 +65,7 @@ def handle_rpc_request(req: Dict[str, Any]) -> Dict[str, Any]:
             "id": req_id,
             "result": {
                 "protocolVersion": "2024-11-05",
-                "serverInfo": {"name": "sre-postmortem-copilot", "version": "0.1.0"},
+                "serverInfo": {"name": "sre-postmortem-copilot", "version": "1.0.0"},
                 "capabilities": {"tools": {}},
             },
         }
